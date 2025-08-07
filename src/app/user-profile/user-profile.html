@@ -1,0 +1,8 @@
+<h1>User profile</h1>
+<div>{{firstName}} {{lastName}}</div>
+<div>@if (showTrialDuration()){Trial activate} @else {
+  Trial deactivated
+}</div>
+<button (click)="activateTrial()">change trial state</button>
+<app-user-biography/>
+<app-user-adress/>
