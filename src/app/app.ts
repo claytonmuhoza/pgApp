@@ -1,6 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
-import {UserProfile} from './user-profile/user-profile';
+import {UserProfile} from './user/user-profile/user-profile';
 
 @Component({
   selector: 'app-root',

@@ -4,5 +4,14 @@
   Trial deactivated
 }</div>
 <button (click)="activateTrial()">change trial state</button>
+@if (isAdmin()){
+  <div>Admin Settings</div>
+  <section>
+
+  </section>
+} @else {
+  <div>User Settings</div>
+  <section></section>
+}
 <app-user-biography/>
 <app-user-adress/>

@@ -1,4 +1,4 @@
-import {Component, computed, signal} from '@angular/core';
+import {Component, computed, signal, WritableSignal} from '@angular/core';
 import {UserBiography} from '../user-biography/user-biography';
 import {UserAdress} from '../user-adress/user-adress';
 
@@ -14,6 +14,7 @@ import {UserAdress} from '../user-adress/user-adress';
 export class UserProfile {
   firstName = 'John';
    lastName = 'Doe';
+   isAdmin: WritableSignal<boolean> = signal(false);
    isTrial = signal(false);
    isTrialExpired = signal(false);
    showTrialDuration = computed(()=>this.isTrial() && !this.isTrialExpired())
